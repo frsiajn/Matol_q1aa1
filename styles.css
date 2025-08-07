@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f4f4;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.bento-grid-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 20px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.bento-grid-item {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.side-by-side {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.box {
+  border-radius: 12px;
+  padding: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.box img {
+  width: 100%;
+  height: auto;
+  margin-top: 10px;
+}
+
+.box.create {
+  background-color: #fdebd5;
+  height: 400px;
+}
+
+.box.content {
+  background-color: #fecb57;
+  height: 400px;
+}
+
+.box.media {
+  background-color: #a786ff;
+  color: white;
+  text-align: center;
+  height: 200px;
+}
+
+.box.manage {
+  background-color: #ffffff;
+  height: 290px;
+}
+
+.box.posting {
+  background-color: #fecb57;
+  height: 300px;
+}
+
+.box.schedule {
+  background-color: #e5dfff;
+  height: 600px;
+}
+
+.box.audience {
+  background-color: #fdebd5;
+  height: 200px;
+}
+
+h1, h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+small {
+  margin-top: 10px;
+  font-size: 0.875rem;
+  color: #333;
+}
